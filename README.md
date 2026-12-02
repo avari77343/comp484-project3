@@ -17,8 +17,7 @@ Open `index.html` in a browser. No build tools or dependencies are required.
 ## GitHub Pages
 Push the contents of this folder to your project repository, then enable GitHub Pages from **Settings → Pages** and select the main branch/root folder. Add the published URL here once GitHub provides it:
 
-
-
+https://avari77343.github.io/comp484-project3/
 
 ## Presentation features: Topics 23 and 27
 
